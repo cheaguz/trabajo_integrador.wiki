@@ -5,4 +5,5 @@
 2)La Ley 25.326 de Protección de Datos Personales fue vulnerada, esta estipula que tenés derecho a acceder, rectificar, actualizar o suprimir tus datos en bases públicas y privadas.
 
 3)En el caso de que mis datos personales fueran expuestos públicamente, realizaría una denuncia a la Dirección Nacional de Protección de datos personales, por incumplimiento de la ley n 25.326 de protección de datos personales, donde se aplicarán las sanciones correspondientes.
+
 4)
